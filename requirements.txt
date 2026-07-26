@@ -1,0 +1,10 @@
+langchain
+langchain_core
+python-dotenv
+langchain_community
+langchain_ollama
+pypdf
+faiss-cpu
+arxiv
+wikipedia
+langchainhub
